@@ -99,7 +99,7 @@ def create_app(test_config: dict | None = None) -> Flask:
         }
         errors = [f"{labels[key]} is required." for key, value in values.items() if not value]
 
-        if values["submission_url"]:
+        if values["submission_url"] and not is_valid_submission_url(values["submission_url"]):
             errors.append("Please enter a valid HTTP or HTTPS submission URL.")
 
         if errors:
