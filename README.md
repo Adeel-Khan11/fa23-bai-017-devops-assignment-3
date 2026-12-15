@@ -121,3 +121,6 @@ docker exec fa23-bai-017-jenkins-agent ls -la /home/jenkins/agent/workspace
 ```
 
 Inspect Jenkins build history, console output, artifacts (`testreport.json`, `test-results.json`, and `ci-evidence/`), and the local receiver output. Capture actual screenshots of the named resources, limits, node status, pipeline stages, passing/failing/corrected builds, archived results, receiver JSON, workspace and queue demonstration. Do not commit database files, private tokens, generated results or virtual environments.
+
+## Jenkins CI Verification
+Automatic SCM polling demonstration for Assignment 3.
