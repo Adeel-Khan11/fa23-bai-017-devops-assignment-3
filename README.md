@@ -124,3 +124,5 @@ Inspect Jenkins build history, console output, artifacts (`testreport.json`, `te
 
 ## Jenkins CI Verification
 Automatic SCM polling demonstration for Assignment 3.
+
+Viva demonstration 12/17/2026 12:49:53
